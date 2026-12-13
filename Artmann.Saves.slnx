@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Artmann.Saves/Artmann.Saves.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Artmann.Saves.Tests/Artmann.Saves.Tests.csproj" />
+  </Folder>
+</Solution>
